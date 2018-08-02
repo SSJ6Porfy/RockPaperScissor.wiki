@@ -20,6 +20,7 @@ Column Name | Data Type | Details |
 Id | integer | Null: False, Primary Key 
 player_one_id | integer | Null: False
 player_two_id | integer | Null: False
+moves | array | Null: False
 complete | boolean | Null: False
 winner | integer | Null: False
 
